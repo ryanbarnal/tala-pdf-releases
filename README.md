@@ -2,15 +2,15 @@
 
 Read, mark up, sign and edit PDFs on Windows, macOS and in any browser. Your files stay on your device.
 
-**Latest version: 0.3.2**, released 14 December 2026. [What's new](https://github.com/ryanbarnal/tala-pdf-releases/releases/tag/v0.3.2)
+**Latest version: 0.3.3**, released 23 December 2026. [What's new](https://github.com/ryanbarnal/tala-pdf-releases/releases/tag/v0.3.3)
 
 ## Download
 
 | Computer | Installer | Size |
 | --- | --- | --- |
-| Windows 10 and 11 (64-bit) | [Tala-PDF-0.3.2-win-x64.exe](https://github.com/ryanbarnal/tala-pdf-releases/releases/download/v0.3.2/Tala-PDF-0.3.2-win-x64.exe) | 126 MB |
-| Mac with Apple silicon (M1 and later) | [Tala-PDF-0.3.2-mac-arm64.dmg](https://github.com/ryanbarnal/tala-pdf-releases/releases/download/v0.3.2/Tala-PDF-0.3.2-mac-arm64.dmg) | 130 MB |
-| Mac with Intel | [Tala-PDF-0.3.2-mac-x64.dmg](https://github.com/ryanbarnal/tala-pdf-releases/releases/download/v0.3.2/Tala-PDF-0.3.2-mac-x64.dmg) | 135 MB |
+| Windows 10 and 11 (64-bit) | [Tala-PDF-0.3.3-win-x64.exe](https://github.com/ryanbarnal/tala-pdf-releases/releases/download/v0.3.3/Tala-PDF-0.3.3-win-x64.exe) | 126 MB |
+| Mac with Apple silicon (M1 and later) | [Tala-PDF-0.3.3-mac-arm64.dmg](https://github.com/ryanbarnal/tala-pdf-releases/releases/download/v0.3.3/Tala-PDF-0.3.3-mac-arm64.dmg) | 128 MB |
+| Mac with Intel | [Tala-PDF-0.3.3-mac-x64.dmg](https://github.com/ryanbarnal/tala-pdf-releases/releases/download/v0.3.3/Tala-PDF-0.3.3-mac-x64.dmg) | 135 MB |
 
 The desktop app comes with a 30-day free trial with every feature, and updates itself when a new
 version is out. After the trial it still opens, reads, searches and prints PDFs; a licence key unlocks
